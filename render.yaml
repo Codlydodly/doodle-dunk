@@ -1,0 +1,8 @@
+services:
+  - type: web
+    name: doodle-dunk
+    runtime: node
+    plan: free
+    region: frankfurt
+    buildCommand: echo ready
+    startCommand: node server.js
